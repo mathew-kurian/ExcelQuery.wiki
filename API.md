@@ -2,7 +2,7 @@ Query
 -----  
 
 ```vba
-FilvbaeSystem(Optional pRootBook) As QueryFS  
+FileSystem(Optional pRootBook) As QueryFS  
 Workbook(Optional pBook) As QueryBook  
 Log(ParamArray pArgs() As Variant)  
 LogF(pFormat As String, ParamArray pArgs() As Variant)  
