@@ -51,9 +51,11 @@ PasteFrom(pSheet As QuerySheet) As QuerySheet
 Delete()  
 Cells(Optional pRange As String = "*") As QueryRange  
 Cell(Optional pCell As String = "A1") As QueryCell  
-  
+```
+
 QueryFS  
--------  
+-------
+```vba  
 File(pPath As String) As QueryFile  
 FilesIn(Optional pFolder As String = "", Optional pExtension As String) As Collection  
 ```
@@ -215,10 +217,11 @@ IsLessThan(pVal As Variant) As Boolean
 IsEqualTo(pVal As Variant) As Boolean  
 IsNotEmpty() As Boolean  
 IsEmpty() As Boolean  
-  
+```
+
 QueryColor  
 ----------  
-constructor(pErr As QueryError) As QueryColor  
+```vba
 RED() As Long  
 BLACK() As Long  
 WHITE() As Long  
